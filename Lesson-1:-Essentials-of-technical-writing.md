@@ -77,6 +77,7 @@ Warnings, gotchas, and prerequisites should appear before you tell them how to d
 Instead, you should write something like this:
 
 > To delete all your data: 
+
 > **WARNING!** These steps will permanently delete all the data in your system. 
 > 1. Make a backup of your data. For details, see [Making a Backup](#).
 > 2. Navigate to **foo > bar**.
@@ -93,11 +94,11 @@ This approach puts the most important information first (there’s that inverted
 # Simplify the language
 Cut out all extraneous words. For example:
 
-made arrangements for -> arranged 
-made the decision -> decided 
-made the measurement of -> measured
-performed the development of -> developed
-is working as expected -> works as expected
+* made arrangements for -> arranged 
+* made the decision -> decided 
+* made the measurement of -> measured
+* performed the development of -> developed
+* is working as expected -> works as expected
 
 Break up long sentences and paragraphs. Use bulleted lists instead of listing options in a sentence, and use bold text to highlight the main points. Remember, readers aren’t here to read; they’re here to get the information as quickly as possible.
 
