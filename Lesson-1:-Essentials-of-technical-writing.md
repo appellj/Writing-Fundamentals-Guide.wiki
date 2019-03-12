@@ -22,7 +22,7 @@ Never assume the user has read the introductory material, as they probably lande
 # Put the most important information first
 Start with the concepts they need to know (link off for more info), then how to do it, and then additional reference info. This follows the “inverted pyramid”:
 
-![Inverted pyramid with "Most important/Newsworthy" at the top followed by "Supporting details" in the middle and "Related information" at the bottom. ](http://www.signaturestylepr.com/blog/write-press-release-using-inverted-pyramid)
+![Inverted pyramid with "Most important/Newsworthy" at the top followed by "Supporting details" in the middle and "Related information" at the bottom.](https://static1.squarespace.com/static/54506302e4b0c5f11fd413ca/t/55786aaee4b058c6d6a4f495/1433955000851/SignatureStylePR-InvertedPyramid.png?format=1000w)
 
 Image credit: http://www.signaturestylepr.com/blog/write-press-release-using-inverted-pyramid
 
