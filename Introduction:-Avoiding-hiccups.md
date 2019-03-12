@@ -6,4 +6,4 @@ There are times when I’m reading a novel and find myself so distracted by beau
 
 Whatever your goal may be, it’s helpful to know the rules so that you can break them with discretion. The lessons in this guide will give you the confidence to do just that—without hiccups.
 
-> Note: If you have real hiccups, drinking water upside-down always works for me.
+> Note: If you have real hiccups, [drinking water upside-down](https://www.psychologytoday.com/blog/complementary-medicine/201003/hiccup-cures) always works for me.
